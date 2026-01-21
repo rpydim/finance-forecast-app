@@ -17,7 +17,7 @@ env:
   - name: MLFLOW_TRACKING_URI
     value: "databricks"
   - name: MLFLOW_EXPERIMENT_NAME
-    value: "/Users/${DATABRICKS_USER}/finance-forecasting"
+    value: "/Shared/finance-forecasting"
   - name: PYTHONUNBUFFERED
     value: "1"
 
